@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#f4f6f8">
-    <title>RuangLaundry — Demo Kasir</title>
+    <title>RuangLaundry</title>
     <style>
         :root {
             color-scheme: light;
@@ -237,7 +237,7 @@
             </nav>
             <div class="side-note"><strong>Versi gambaran</strong>Data dan transaksi di halaman ini hanya contoh. Belum tersambung ke PHP atau database.</div>
             <div class="side-bottom">
-                <div class="avatar">GJ</div>
+                <div class="avatar">X</div>
                 <div class="profile-copy"><div class="profile-name">Giovani Jefrey</div><div class="profile-role">Admin</div></div>
                 <button class="logout" id="logoutBtn" aria-label="Keluar" title="Keluar">↪</button>
             </div>
@@ -566,7 +566,7 @@
             const login = document.createElement("section");
             login.className = "login-screen";
             login.id = "loginScreen";
-            login.innerHTML = `<form class="login-card" id="loginForm"><div class="brand"><div class="brand-mark">R</div><div class="brand-copy"><div class="brand-name" style="color:var(--ink)">RuangLaundry</div><span class="brand-caption" style="color:var(--muted)">SISTEM KASIR LAUNDRY</span></div></div><div class="eyebrow">Selamat datang kembali</div><h1>Masuk ke akun Anda</h1><p class="subtitle">Masuk untuk mengelola operasional laundry.</p><div class="field"><label for="username">Username</label><input class="input" id="username" autocomplete="username" placeholder="Masukkan username" required></div><div class="field"><label for="password">Password</label><input class="input" id="password" type="password" autocomplete="current-password" placeholder="Masukkan password" required></div><p class="auth-message" id="authMessage" role="status" aria-live="polite"></p><button class="button button-primary" type="submit">Masuk ke dashboard →</button><p class="login-note">Akun demo bersama: <strong>admin</strong> · Password: <strong>uastekweb123</strong><br>Login ini belum memakai server; jangan gunakan untuk data asli.</p></form>`;
+            login.innerHTML = `<form class="login-card" id="loginForm"><div class="brand"><div class="brand-mark">R</div><div class="brand-copy"><div class="brand-name" style="color:var(--ink)">RuangLaundry</div><span class="brand-caption" style="color:var(--muted)">SISTEM KASIR LAUNDRY</span></div></div><div class="eyebrow">Selamat datang kembali</div><h1>Masuk ke akun Anda</h1><p class="subtitle">Masuk untuk mengelola operasional laundry.</p><div class="field"><label for="username">Username</label><input class="input" id="username" autocomplete="username" placeholder="Masukkan username" required></div><div class="field"><label for="password">Password</label><input class="input" id="password" type="password" autocomplete="current-password" placeholder="Masukkan password" required></div><p class="auth-message" id="authMessage" role="status" aria-live="polite"></p><button class="button button-primary" type="submit">Masuk ke dashboard →</button><p class="login-note"></p></form>`;
             document.body.appendChild(login);
             login.querySelector("#loginForm").addEventListener("submit", event => {
                 event.preventDefault();
